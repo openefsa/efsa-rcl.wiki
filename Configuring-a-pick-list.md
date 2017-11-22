@@ -1,1 +1,0 @@
- # Configuring a pick-list
